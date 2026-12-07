@@ -123,7 +123,7 @@
             <!-- Buscador y Carrito -->
             <div class="flex items-center gap-2 sm:gap-3 shrink-0">
                 <div class="relative hidden sm:block">
-                    <input type="text" id="searchInput" onkeyup="filterProducts()" placeholder="Buscar alimento, cama, arnés..." 
+                    <input type="text" id="searchInput" onkeyup="filterProducts()" placeholder="Buscar alimento, snack, cama..." 
                            class="pl-9 pr-4 py-2 rounded-full border-2 border-lucmaSky focus:border-lucmaTeal focus:outline-none text-sm w-44 xl:w-64 transition">
                     <i data-lucide="search" class="w-4 h-4 text-gray-400 absolute left-3 top-3"></i>
                 </div>
@@ -142,13 +142,13 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center">
             <div class="space-y-6 text-center md:text-left">
                 <span class="inline-block bg-white text-lucmaTeal font-extrabold px-4 py-1.5 rounded-full text-sm shadow-sm">
-                    🐶 Perros • 🐱 Gatos • 🧶 Accesorios • 🧼 Higiene
+                    🐶 Perros • 🐱 Gatos • 🦴 Snacks • 🧼 Higiene y Accesorios
                 </span>
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-lucmaTeal leading-tight">
                     Todo para consentir a <span class="text-lucmaOrange">tus mascotas</span>
                 </h1>
                 <p class="text-lg text-gray-600 font-semibold max-w-lg mx-auto md:mx-0">
-                    Descubre nuestro stock actualizado de alimentos secos y húmedos, camas suaves, arneses, jabones y accesorios en LUCMA Pets Boutique.
+                    Explora los 155 productos de LUCMA Pets Boutique: alimentos secos y húmedos, snacks, arenas, camas, arneses, shampoos y más.
                 </p>
                 <div class="flex flex-wrap gap-4 justify-center md:justify-start pt-2">
                     <a href="#catalogo" class="bg-lucmaOrange hover:bg-lucmaOrangeHover text-white font-bold px-8 py-4 rounded-full shadow-lg transition transform hover:-translate-y-0.5 flex items-center gap-2">
@@ -165,13 +165,13 @@
             <div class="flex justify-center">
                 <div class="bg-white p-8 rounded-3xl shadow-xl border-4 border-white max-w-md w-full text-center relative">
                     <div class="absolute -top-4 -right-4 bg-lucmaOrange text-white font-bold px-4 py-2 rounded-full shadow-md rotate-6 text-sm">
-                        ¡Bienvenidos! 🐾
+                        155 Productos 🐾
                     </div>
                     <img src="https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_00000000d6a881f5ab366df8583cb3e2.png" 
                          alt="LUCMA Pets Boutique Logo" 
                          class="w-64 sm:w-72 h-auto mx-auto object-contain mb-4 drop-shadow-sm">
                     <p class="brand-font text-xl text-lucmaTeal font-bold">Calidad y cariño en cada detalle 🧡</p>
-                    <p class="text-sm text-gray-500 mt-1">Stock disponible con pedido rápido por WhatsApp</p>
+                    <p class="text-sm text-gray-500 mt-1">Pedido rápido directo a nuestro WhatsApp</p>
                 </div>
             </div>
         </div>
@@ -181,7 +181,7 @@
     <main id="catalogo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 flex-grow">
         <div class="text-center mb-10">
             <h2 class="text-3xl sm:text-4xl font-bold text-lucmaTeal">Nuestro Catálogo</h2>
-            <p class="text-gray-500 font-semibold mt-2">20 productos disponibles en stock • Filtra por categoría o agrega directo al carrito</p>
+            <p class="text-gray-500 font-semibold mt-2">Filtra por categoría o busca por nombre para agregar a tu carrito</p>
         </div>
 
         <!-- Buscador Móvil -->
@@ -192,26 +192,29 @@
 
         <!-- Filtros de Categoría -->
         <div class="flex flex-wrap justify-center gap-3 mb-10" id="category-filters">
-            <button onclick="setCategory('todos')" data-cat="todos" class="cat-btn active bg-lucmaTeal text-white font-bold px-6 py-2.5 rounded-full shadow-sm transition">
-                Todos (20)
+            <button onclick="setCategory('todos')" data-cat="todos" class="cat-btn active bg-lucmaTeal text-white font-bold px-5 py-2.5 rounded-full shadow-sm transition">
+                Todos (155)
             </button>
-            <button onclick="setCategory('perros')" data-cat="perros" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-6 py-2.5 rounded-full border border-gray-200 transition">
+            <button onclick="setCategory('perros')" data-cat="perros" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-5 py-2.5 rounded-full border border-gray-200 transition">
                 🐶 Perros
             </button>
-            <button onclick="setCategory('gatos')" data-cat="gatos" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-6 py-2.5 rounded-full border border-gray-200 transition">
+            <button onclick="setCategory('gatos')" data-cat="gatos" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-5 py-2.5 rounded-full border border-gray-200 transition">
                 🐱 Gatos
             </button>
-            <button onclick="setCategory('alimentos')" data-cat="alimentos" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-6 py-2.5 rounded-full border border-gray-200 transition">
-                🦴 Alimentos y Húmedos
+            <button onclick="setCategory('alimentos')" data-cat="alimentos" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-5 py-2.5 rounded-full border border-gray-200 transition">
+                🦴 Alimentos y Snacks
             </button>
-            <button onclick="setCategory('accesorios')" data-cat="accesorios" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-6 py-2.5 rounded-full border border-gray-200 transition">
-                🛏️ Camas, Arneses e Higiene
+            <button onclick="setCategory('higiene')" data-cat="higiene" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-5 py-2.5 rounded-full border border-gray-200 transition">
+                🧼 Higiene, Arenas y Antipulgas
+            </button>
+            <button onclick="setCategory('accesorios')" data-cat="accesorios" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-5 py-2.5 rounded-full border border-gray-200 transition">
+                🛏️ Camas, Paseos y Accesorios
             </button>
         </div>
 
         <!-- Grid de Productos -->
         <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
-            <!-- Los productos se cargan dinámicamente desde JavaScript -->
+            <!-- Los 155 productos se cargan dinámicamente desde JavaScript -->
         </div>
 
         <!-- Mensaje si no hay resultados -->
@@ -342,239 +345,201 @@
         ¡Producto agregado al carrito! 🐾
     </div>
 
-    <!-- Lógica de la Tienda (Productos y Carrito) -->
+    <!-- Lógica de la Tienda (155 Productos y Carrito) -->
     <script>
-        // 1. CONFIGURACIÓN DE TU TIENDA
         const WHATSAPP_NUMBER = "593968503048";
 
-        // 2. CATÁLOGO DE PRODUCTOS EN STOCK (LUCMA Pets Boutique)
+        const IMG_DOG_FOOD = "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80";
+        const IMG_PUPPY_FOOD = "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80";
+        const IMG_CAT_FOOD = "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80";
+        const IMG_WET_FOOD = "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=500&q=80";
+        const IMG_SNACKS = "https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?auto=format&fit=crop&w=500&q=80";
+        const IMG_HYGIENE = "https://images.unsplash.com/photo-1582798358481-d199fb7347bb?auto=format&fit=crop&w=500&q=80";
+        const IMG_CAT_LITTER = "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=500&q=80";
+        const IMG_BED_WHITE = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_00000000e76081f5aa87fff10544d546.png";
+        const IMG_BED_GREEN = "https://images.unsplash.com/photo-1545249390-6bdfa286032f?auto=format&fit=crop&w=500&q=80";
+        const IMG_HARNESS = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_000000001c5081f58de81acf765b3eda.png";
+        const IMG_TOYS = "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=500&q=80";
+
         const products = [
-            {
-                id: 1,
-                name: "Avant Premium gatos esterilizado 1.7 kg",
-                category: "alimentos",
-                pet: "gatos",
-                price: 10.95,
-                stock: 2,
-                tag: "2 disp.",
-                image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa blanca y rosa de plástico, mediana, rectangular. Alimento para gatos esterilizados de 1.7 kg."
-            },
-            {
-                id: 2,
-                name: "Alcon naranja adultos",
-                category: "alimentos",
-                pet: "perros",
-                price: 3.38,
-                stock: 3,
-                tag: "3 disp.",
-                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Fundas naranja y verde de 2 kg, alimento seco para perros adultos."
-            },
-            {
-                id: 3,
-                name: "Avant Premium Adultos Pollo",
-                category: "alimentos",
-                pet: "perros",
-                price: 20.53,
-                stock: 3,
-                tag: "3 disp.",
-                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa negra y naranja de alimento seco para perros adultos."
-            },
-            {
-                id: 4,
-                name: "AVANT Premium Adultos Razas Miniaturas y Pequeñas 4kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 21.47,
-                stock: 3,
-                tag: "4 kg",
-                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa negra y naranja, 4 kilos, croquetas para perro adulto de razas miniaturas y pequeñas."
-            },
-            {
-                id: 5,
-                name: "Avant Premium Senior 4kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 21.57,
-                stock: 3,
-                tag: "Senior 4kg",
-                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa negra grande con detalles morados, alimento seco para perro senior."
-            },
-            {
-                id: 6,
-                name: "Avant Premium Sensitive perro 4kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 33.10,
-                stock: 3,
-                tag: "Sensitive",
-                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa negra con detalles naranjas, alimento seco para perro, 4 kg."
-            },
-            {
-                id: 7,
-                name: "Bio Cani rojo alimento perros adultos 2kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 8.75,
-                stock: 2,
-                tag: "2 disp.",
-                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa roja de alimento seco 2 kg para perros adultos."
-            },
-            {
-                id: 8,
-                name: "Cani Adultos alimento para perros 31kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 0.75,
-                stock: 68,
-                tag: "68 disp.",
-                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa azul grande de plástico con perro, 31 kg."
-            },
-            {
-                id: 9,
-                name: "Cani alimento premium adultos 4kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 16.95,
-                stock: 2,
-                tag: "4 kg",
-                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa plástica roja y negra de 4 kg para perros adultos."
-            },
-            {
-                id: 10,
-                name: "Avant cachorro mini pollo 4kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 22.50,
-                stock: 3,
-                tag: "Cachorro",
-                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa negra plástica 4 kilos con detalles turquesa y perro cachorro mini sabor pollo."
-            },
-            {
-                id: 11,
-                name: "Avant Cachorros Pollo 4kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 21.66,
-                stock: 3,
-                tag: "Cachorros",
-                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa negra mediana con detalles azul y blanco, croqueta redonda."
-            },
-            {
-                id: 12,
-                name: "Avant Premium Cachorros Pollo 4kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 21.66,
-                stock: 3,
-                tag: "4 kg",
-                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa negra y azul, croquetas secas, 4 kilos."
-            },
-            {
-                id: 13,
-                name: "Avant Premium gatos 1,7 kg",
-                category: "alimentos",
-                pet: "gatos",
-                price: 10.95,
-                stock: 3,
-                tag: "Gatos 1.7kg",
-                image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80",
-                description: "Saco blanco y morado de alimento seco para gatos."
-            },
-            {
-                id: 14,
-                name: "Asuntol jabón para perros",
-                category: "accesorios",
-                pet: "perros",
-                price: 5.55,
-                stock: 13,
-                tag: "13 disp.",
-                image: "https://images.unsplash.com/photo-1582798358481-d199fb7347bb?auto=format&fit=crop&w=500&q=80",
-                description: "Jabón rojo y amarillo en caja de cartón 100 g."
-            },
-            {
-                id: 15,
-                name: "Cama blanca y café redonda para mascotas",
-                category: "accesorios",
-                pet: "perros",
-                price: 25.00,
-                stock: 2,
-                tag: "Cama Nido",
-                image: "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_00000000e76081f5aa87fff10544d546.png",
-                description: "Cama blanca acolchada, redonda, suave, tipo nido."
-            },
-            {
-                id: 16,
-                name: "Cama peluda verde y cafe",
-                category: "accesorios",
-                pet: "gatos",
-                price: 13.50,
-                stock: 2,
-                tag: "2 disp.",
-                image: "https://images.unsplash.com/photo-1545249390-6bdfa286032f?auto=format&fit=crop&w=500&q=80",
-                description: "Cama redonda verde de felpa suave con interior beige."
-            },
-            {
-                id: 17,
-                name: "Arnes gris para perro con correa",
-                category: "accesorios",
-                pet: "perros",
-                price: 7.25,
-                stock: 1,
-                tag: "Último (1)",
-                image: "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_000000001c5081f58de81acf765b3eda.png",
-                description: "Arnés gris de nylon con correa y manija acolchada."
-            },
-            {
-                id: 18,
-                name: "BDL cortadora de pelo eléctrica",
-                category: "accesorios",
-                pet: "perros",
-                price: 18.75,
-                stock: 1,
-                tag: "Último (1)",
-                image: "https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?auto=format&fit=crop&w=500&q=80",
-                description: "Cortadora eléctrica beige y negra, tamaño mediano, forma alargada."
-            },
-            {
-                id: 19,
-                name: "Alcon azul alimento para cachorros 2kg",
-                category: "alimentos",
-                pet: "perros",
-                price: 4.13,
-                stock: 3,
-                tag: "Cachorros 2kg",
-                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
-                description: "Bolsa azul de plástico con alimento seco sabor pollo 2 kg."
-            },
-            {
-                id: 20,
-                name: "Alimento húmedo cordero y vegetales",
-                category: "alimentos",
-                pet: "gatos",
-                price: 0.88,
-                stock: 3,
-                tag: "Húmedo",
-                image: "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=500&q=80",
-                description: "Lata metálica pequeña color azul con tapa abre fácil."
-            }
-        ];
+            { id: 1, name: "Alcon azul alimento para cachorros 2kg", category: "alimentos", pet: "perros", price: 4.13, tag: "Perros", description: "Alimento seco formulado para cachorros, presentación de 2 kg." },
+            { id: 2, name: "Alcon naranja adultos", category: "alimentos", pet: "perros", price: 3.38, tag: "Alimento premium perros adultos", description: "Alimento seco para perros adultos en presentación de 2 kg." },
+            { id: 3, name: "Alimento húmedo cordero y vegetales", category: "alimentos", pet: "perros", price: 0.88, tag: "Perros", description: "Alimento húmedo con sabor a cordero y vegetales." },
+            { id: 4, name: "Arnes gris para perro con correa", category: "accesorios", pet: "perros", price: 7.25, tag: "Collares y correas para perros", description: "Arnés gris para perro con correa incluída para paseos cómodos." },
+            { id: 5, name: "Asuntol jabón para perros", category: "higiene", pet: "perros", price: 5.55, tag: "Antipulgas", description: "Jabón antiparasitario de 100 g para higiene y protección de perros." },
+            { id: 6, name: "Avant cachorro mini pollo 4kg", category: "alimentos", pet: "perros", price: 22.50, tag: "Alimento premium perros cachorros", description: "Croquetas sabor pollo de 4 kg para cachorros de raza mini." },
+            { id: 7, name: "Avant Cachorros Pollo 4kg", category: "alimentos", pet: "perros", price: 21.66, tag: "Alimento premium perros cachorros", description: "Alimento seco sabor pollo de 4 kg para etapa de cachorro." },
+            { id: 8, name: "Avant Premium Adultos Pollo", category: "alimentos", pet: "perros", price: 20.53, tag: "Alimento premium perros adultos", description: "Alimento seco sabor pollo para perros adultos." },
+            { id: 9, name: "AVANT Premium Adultos Razas Miniaturas y Pequeñas 4kg", category: "alimentos", pet: "perros", price: 21.47, tag: "Alimento premium perros adultos", description: "Croquetas de 4 kg adaptadas a perros adultos miniaturas y pequeños." },
+            { id: 10, name: "Avant Premium Cachorros Pollo 4kg", category: "alimentos", pet: "perros", price: 21.66, tag: "Alimento premium perros cachorros", description: "Alimento seco de 4 kg sabor pollo para cachorros." },
+            { id: 11, name: "Avant Premium gatos 1,7 kg", category: "alimentos", pet: "gatos", price: 10.95, tag: "Alimento super premium gatos adultos", description: "Alimento seco para gatos adultos en presentación de 1.7 kg." },
+            { id: 12, name: "Avant Premium gatos esterilizado 1.7 kg", category: "alimentos", pet: "gatos", price: 10.95, tag: "Alimento gato esterilizado", description: "Fórmula de 1.7 kg pensada para gatos esterilizados." },
+            { id: 13, name: "Avant Premium Senior 4kg", category: "alimentos", pet: "perros", price: 21.57, tag: "Alimento premium perros adultos", description: "Alimento seco de 4 kg para perros en etapa senior." },
+            { id: 14, name: "Avant Premium Sensitive perro 4kg", category: "alimentos", pet: "perros", price: 33.10, tag: "Alimento premium perros adultos", description: "Fórmula de 4 kg para perros con sensibilidad digestiva o cutánea." },
+            { id: 15, name: "BDL cortadora de pelo eléctrica", category: "accesorios", pet: "perros", price: 18.75, tag: "Máquina cortadora de pelo", description: "Cortadora eléctrica para mantenimiento y arreglo del pelaje." },
+            { id: 16, name: "Bio Cani rojo alimento perros adultos 2kg", category: "alimentos", pet: "perros", price: 8.75, tag: "Alimento premium perros adultos", description: "Alimento seco de 2 kg para perros adultos." },
+            { id: 17, name: "Cama blanca y café redonda para mascotas", category: "accesorios", pet: "perros", price: 25.00, tag: "Camas y cojines", description: "Cama redonda acolchada en tonos blanco y café para descanso." },
+            { id: 18, name: "Cama peluda verde y cafe", category: "accesorios", pet: "gatos", price: 13.50, tag: "Camas y cojines", description: "Cama suave de felpa en tonos verde y café." },
+            { id: 19, name: "Cani Adultos alimento para perros 31kg", category: "alimentos", pet: "perros", price: 0.75, tag: "Alimento premium perros adultos", description: "Alimento para perros adultos en presentación de 31 kg." },
+            { id: 20, name: "Cani alimento premium adultos 4kg", category: "alimentos", pet: "perros", price: 16.95, tag: "Alimento premium perros adultos", description: "Alimento seco para perros adultos de 4 kg." },
+            { id: 21, name: "Cani Bio Senior 15kg", category: "alimentos", pet: "perros", price: 1.75, tag: "Alimento premium perros adultos", description: "Alimento para perros senior en presentación de 15 kg." },
+            { id: 22, name: "CANI Cachorros alimento premium 4kg", category: "alimentos", pet: "perros", price: 9.86, tag: "Alimento premium perros cachorros", description: "Alimento seco de 4 kg para cachorros." },
+            { id: 23, name: "Cani mentos Alimento cachorros razas medianas y grandes 4kg", category: "alimentos", pet: "perros", price: 18.80, tag: "Alimento premium perros cachorros", description: "Croquetas de 4 kg para cachorros de razas medianas y grandes." },
+            { id: 24, name: "CANI mentos Alimento Senior 7+ verde premium 4kg", category: "alimentos", pet: "perros", price: 21.15, tag: "Alimento premium perros adultos", description: "Alimento de 4 kg para perros senior mayores de 7 años." },
+            { id: 25, name: "Cani Premium Adultos Razas Pequeñas 4kg", category: "alimentos", pet: "perros", price: 19.25, tag: "Alimento premium perros adultos", description: "Alimento seco de 4 kg para perros adultos de razas pequeñas." },
+            { id: 26, name: "Cani Premium Cachorros 2kg", category: "alimentos", pet: "perros", price: 10.70, tag: "Alimento premium perros cachorros", description: "Alimento para cachorros en presentación de 2 kg." },
+            { id: 27, name: "Cani Premium cachorros 4kg", category: "alimentos", pet: "perros", price: 20.10, tag: "Alimento premium perros cachorros", description: "Alimento para cachorros en presentación de 4 kg." },
+            { id: 28, name: "Cani rojo alimento perro adultos", category: "alimentos", pet: "perros", price: 10.00, tag: "Alimento premium perros adultos", description: "Alimento seco formulado para perros adultos." },
+            { id: 29, name: "Carnitas Cerdo Salmón trocitos", category: "alimentos", pet: "perros", price: 1.20, tag: "Perros", description: "Trocitos de cerdo y salmón para perros." },
+            { id: 30, name: "Carnitas Cream snack gatos atún", category: "alimentos", pet: "gatos", price: 4.74, tag: "Snacks para gatos", description: "Snack cremoso sabor atún para gatos." },
+            { id: 31, name: "Carnitas Cream snack premium cerdo", category: "alimentos", pet: "gatos", price: 4.74, tag: "Snacks para gatos", description: "Snack cremoso sabor cerdo para gatos." },
+            { id: 32, name: "Carnitas Pavo Salmón trocitos", category: "alimentos", pet: "gatos", price: 1.25, tag: "Gatos", description: "Trocitos de pavo y salmón para gatos." },
+            { id: 33, name: "Carnitas Pavo y Ternera Trocitos en Salsa", category: "alimentos", pet: "perros", price: 1.20, tag: "Perros", description: "Trocitos de pavo y ternera en salsa para perros." },
+            { id: 34, name: "Carnitas Pollo Cerdo comida húmeda gatos adultos", category: "alimentos", pet: "gatos", price: 1.25, tag: "Gatos", description: "Comida húmeda pollo y cerdo para gatos adultos." },
+            { id: 35, name: "Carnitas snack de carne para gatos", category: "alimentos", pet: "gatos", price: 3.63, tag: "Snacks para gatos", description: "Snack sabor carne ideal para consentir a tu gato." },
+            { id: 36, name: "Carnitas Snack Premium de carne", category: "alimentos", pet: "perros", price: 4.06, tag: "Snacks para perros", description: "Snack sabor carne para perros." },
+            { id: 37, name: "Carnitas Snack Premium XL", category: "alimentos", pet: "perros", price: 7.92, tag: "Snacks para perros", description: "Snack tamaño XL para perros." },
+            { id: 38, name: "Carnitas trocitos en salsa", category: "alimentos", pet: "perros", price: 1.20, tag: "Perros", description: "Trocitos en salsa para perros." },
+            { id: 39, name: "Carnitas Trocitos en salsa perro adulto", category: "alimentos", pet: "perros", price: 1.20, tag: "Comida húmeda para perros", description: "Comida húmeda en salsa para perro adulto." },
+            { id: 40, name: "CatFred arena premium azul", category: "higiene", pet: "gatos", price: 6.50, tag: "Arena para Gatos", description: "Arena sanitaria para gatos línea premium." },
+            { id: 41, name: "Chewyy snack masticable tocino", category: "alimentos", pet: "perros", price: 1.21, tag: "Snacks para perros", description: "Snack masticable sabor tocino para perros." },
+            { id: 42, name: "Chiki pollo 18kg", category: "alimentos", pet: "gatos", price: 1.00, tag: "Gatos", description: "Alimento sabor pollo para gatos, presentación de 18 kg." },
+            { id: 43, name: "Comedero acero inoxidable", category: "accesorios", pet: "perros", price: 10.50, tag: "Comederos", description: "Comedero resistente de acero inoxidable." },
+            { id: 44, name: "Comedero acero inoxidable naranja", category: "accesorios", pet: "perros", price: 10.50, tag: "Comederos", description: "Comedero de acero inoxidable con detalle naranja." },
+            { id: 45, name: "Comedero doble acero azul, naranja, verde", category: "accesorios", pet: "perros", price: 4.50, tag: "Comederos", description: "Comedero doble con tazones de acero en tonos alegres." },
+            { id: 46, name: "Comedero lento redondo azul, rosa, verde", category: "accesorios", pet: "perros", price: 4.00, tag: "Comederos", description: "Comedero redondo de alimentación lenta para evitar atragantamientos." },
+            { id: 47, name: "Correa de perlas para perro", category: "accesorios", pet: "perros", price: 7.25, tag: "Collares y correas para perros", description: "Correa decorativa con perlas para paseo." },
+            { id: 48, name: "Correa trenzada rosa y turquesa", category: "accesorios", pet: "perros", price: 6.00, tag: "Collares y correas para perros", description: "Correa trenzada en colores rosa y turquesa." },
+            { id: 49, name: "Dispensador blanco automatico", category: "accesorios", pet: "perros", price: 15.65, tag: "Dispensadores de alimentos", description: "Dispensador blanco automático para alimento de mascotas." },
+            { id: 50, name: "Dispensador turquesa para mascotas", category: "accesorios", pet: "perros", price: 15.65, tag: "Dispensadores de alimentos", description: "Dispensador color turquesa práctico para alimento." },
+            { id: 51, name: "Dodi tapetes absorbentes XG", category: "higiene", pet: "perros", price: 8.99, tag: "Baño artificial para mascotas", description: "Tapetes absorbentes extra grandes para entrenamiento o baño interior." },
+            { id: 52, name: "Dog Care higado y vegetales", category: "alimentos", pet: "perros", price: 0.88, tag: "Perros", description: "Alimento húmedo sabor hígado y vegetales para perros." },
+            { id: 53, name: "Felix azul snacks carne de pollo gatos", category: "alimentos", pet: "gatos", price: 0.87, tag: "Snacks para gatos", description: "Snacks sabor carne de pollo para gatos." },
+            { id: 54, name: "Felix Travesuras snacks salmón 40g", category: "alimentos", pet: "gatos", price: 0.87, tag: "Snacks para gatos", description: "Snacks sabor salmón de 40 g para gatos." },
+            { id: 55, name: "Güerpo Life café alimento perros adultos", category: "alimentos", pet: "perros", price: 1.30, tag: "Alimento premium perros adultos", description: "Alimento para perros adultos." },
+            { id: 56, name: "Juguete interactivo azul y naranja para gatos", category: "accesorios", pet: "gatos", price: 7.25, tag: "Juegos para gatos", description: "Juguete interactivo en azul y naranja para estimular a tu gato." },
+            { id: 57, name: "Juguete para gatos pajaro con plumas", category: "accesorios", pet: "gatos", price: 7.50, tag: "Juegos para gatos", description: "Juguete tipo pájaro con plumas para juego y caza." },
+            { id: 58, name: "Leva Can shampoo medicado", category: "higiene", pet: "perros", price: 13.00, tag: "Shampoo y jabones", description: "Shampoo medicado para el cuidado dermatológico canino." },
+            { id: 59, name: "Mamu Básico Adultos 30kg", category: "alimentos", pet: "perros", price: 0.80, tag: "Alimento premium perros adultos", description: "Alimento para perros adultos en presentación de 30 kg." },
+            { id: 60, name: "Más can masticables 100g", category: "alimentos", pet: "perros", price: 4.97, tag: "Snacks para perros", description: "Premios masticables de 100 g para perros." },
+            { id: 61, name: "Mascan masticable ahumado", category: "alimentos", pet: "perros", price: 1.57, tag: "Snacks para perros", description: "Snack masticable ahumado para perros." },
+            { id: 62, name: "Mascan masticable natural", category: "alimentos", pet: "perros", price: 2.14, tag: "Snacks para perros", description: "Snack masticable natural para perros." },
+            { id: 63, name: "Mascan masticable sabor carne", category: "alimentos", pet: "perros", price: 3.36, tag: "Snacks para perros", description: "Snack masticable sabor carne para perros." },
+            { id: 64, name: "Mascan Masticable sabor carne Hg", category: "alimentos", pet: "perros", price: 9.22, tag: "Snacks para perros", description: "Snack masticable sabor carne presentación grande." },
+            { id: 65, name: "Mascan masticable sason carne", category: "alimentos", pet: "perros", price: 4.84, tag: "Snacks para perros", description: "Snack masticable sazón carne para perros." },
+            { id: 66, name: "Mascan Masticables natural", category: "alimentos", pet: "perros", price: 2.90, tag: "Snacks para perros", description: "Premios masticables naturales para perros." },
+            { id: 67, name: "Mascan Masticables sabor carne", category: "alimentos", pet: "perros", price: 2.25, tag: "Snacks para perros", description: "Premios masticables sabor carne para perros." },
+            { id: 68, name: "Mascan masticales pollo", category: "alimentos", pet: "perros", price: 3.45, tag: "Snacks para perros", description: "Premios masticables sabor pollo para perros." },
+            { id: 69, name: "Mascotas Pulga Kill rojo antiparasitario", category: "higiene", pet: "perros", price: 6.30, tag: "Antipulgas", description: "Antiparasitario para protección contra pulgas y parásitos." },
+            { id: 70, name: "Mascotas Pulga Kill rojo antipulgas", category: "higiene", pet: "perros", price: 5.35, tag: "Antipulgas", description: "Antipulgas para control de parásitos externos." },
+            { id: 71, name: "Mastican masticables pollo", category: "alimentos", pet: "perros", price: 1.99, tag: "Snacks para perros", description: "Snack masticable sabor pollo para perros." },
+            { id: 72, name: "Michu gato pollo 18kg", category: "alimentos", pet: "gatos", price: 1.00, tag: "Gatos", description: "Alimento sabor pollo para gatos en presentación de 18 kg." },
+            { id: 73, name: "Michu pollo 2kg", category: "alimentos", pet: "gatos", price: 6.57, tag: "Gatos", description: "Alimento sabor pollo para gatos en bolsa de 2 kg." },
+            { id: 74, name: "Michu rojo alimento para gatos", category: "alimentos", pet: "gatos", price: 1.88, tag: "Gatos", description: "Alimento formulado para gatos." },
+            { id: 75, name: "Minima Huesitos para perros arroz y carne 500g", category: "alimentos", pet: "perros", price: 4.34, tag: "Snacks para perros", description: "Huesitos snack sabor arroz y carne de 500 g." },
+            { id: 76, name: "Minma Huesitos snack perros", category: "alimentos", pet: "perros", price: 1.03, tag: "Snacks para perros", description: "Huesitos snack para perros." },
+            { id: 77, name: "Minma Huesitos snacks para perros", category: "alimentos", pet: "perros", price: 4.34, tag: "Snacks para perros", description: "Huesitos snack para perros." },
+            { id: 78, name: "Mochila transportadora gris", category: "accesorios", pet: "perros", price: 34.75, tag: "Transportadores", description: "Mochila transportadora gris cómoda para trasladar a tu mascota." },
+            { id: 79, name: "Mystikat arena para gatos aglomerante 10kg", category: "higiene", pet: "gatos", price: 5.80, tag: "Arena para Gatos", description: "Arena aglomerante de 10 kg para fácil limpieza de la bandeja." },
+            { id: 80, name: "Nature Atún & Camarón", category: "alimentos", pet: "gatos", price: 1.04, tag: "Gatos", description: "Alimento húmedo sabor atún y camarón para gatos." },
+            { id: 81, name: "Nature's Gato adulto esterilizado", category: "alimentos", pet: "gatos", price: 1.04, tag: "Gatos", description: "Alimento húmedo para gato adulto esterilizado." },
+            { id: 82, name: "NutraPro adulto gatos 500g", category: "alimentos", pet: "gatos", price: 3.58, tag: "Alimento super premium gatos adultos", description: "Alimento seco de 500 g para gatos adultos." },
+            { id: 83, name: "NutraPro Adultos light 2kg", category: "alimentos", pet: "perros", price: 10.47, tag: "Alimento premium perros adultos", description: "Fórmula light de 2 kg para perros adultos." },
+            { id: 84, name: "NutraPro adultos perros", category: "alimentos", pet: "perros", price: 35.00, tag: "Alimento premium perros adultos", description: "Alimento seco para perros adultos." },
+            { id: 85, name: "NutraPro arena para gatos premium", category: "higiene", pet: "gatos", price: 6.55, tag: "Arena para Gatos", description: "Arena sanitaria premium para gatos." },
+            { id: 86, name: "NutraPro Atún y Sardina", category: "alimentos", pet: "gatos", price: 1.12, tag: "Gatos", description: "Alimento húmedo sabor atún y sardina para gatos." },
+            { id: 87, name: "NutraPro cachorro razas pequeñas", category: "alimentos", pet: "perros", price: 36.00, tag: "Alimento premium perros cachorros", description: "Alimento seco para cachorros de razas pequeñas." },
+            { id: 88, name: "NutraPro Chunk Paté adultos cerdo y salmón", category: "alimentos", pet: "perros", price: 1.12, tag: "Comida húmeda para perros", description: "Paté en trozos cerdo y salmón para perros adultos." },
+            { id: 89, name: "NutraPro Chunk Paté adultos pollo carne hígado", category: "alimentos", pet: "perros", price: 1.12, tag: "Perros", description: "Paté en trozos pollo, carne e hígado para perros adultos." },
+            { id: 90, name: "NutraPro Chunk Paté cordero adultos", category: "alimentos", pet: "perros", price: 1.12, tag: "Perros", description: "Paté en trozos sabor cordero para perros adultos." },
+            { id: 91, name: "NutraPro Chunk Paté gatitos pollo y atún", category: "alimentos", pet: "gatos", price: 1.12, tag: "Gatos", description: "Paté en trozos pollo y atún especial para gatitos." },
+            { id: 92, name: "NutraPro Chunk Paté pollo perros", category: "alimentos", pet: "perros", price: 1.12, tag: "Perros", description: "Paté en trozos sabor pollo para perros." },
+            { id: 93, name: "NutraPro Delibites Hair Ball Control pollo 100g", category: "alimentos", pet: "gatos", price: 1.50, tag: "Snacks para gatos", description: "Snacks de 100 g sabor pollo para control de bolas de pelo." },
+            { id: 94, name: "NutraPro Delibites morado snacks para gato", category: "alimentos", pet: "gatos", price: 1.50, tag: "Snacks para gatos", description: "Snacks Delibites para gatos." },
+            { id: 95, name: "NutraPro Delibites snacks gato", category: "alimentos", pet: "gatos", price: 1.50, tag: "Snacks para gatos", description: "Snacks para gatos línea Delibites." },
+            { id: 96, name: "NutraPro gato esterilizado 2kg", category: "alimentos", pet: "gatos", price: 10.41, tag: "Alimento gato esterilizado", description: "Alimento seco de 2 kg para gatos esterilizados." },
+            { id: 97, name: "NutraPro gatos esterilizados 500g", category: "alimentos", pet: "gatos", price: 3.46, tag: "Alimento gato esterilizado", description: "Alimento seco de 500 g para gatos esterilizados." },
+            { id: 98, name: "NutraPro morado comida húmeda gatos esterilizados", category: "alimentos", pet: "gatos", price: 1.12, tag: "Alimento gato esterilizado", description: "Comida húmeda para gatos esterilizados." },
+            { id: 99, name: "NutraPro Senior 2kg", category: "alimentos", pet: "perros", price: 10.00, tag: "Alimento premium perros adultos", description: "Alimento seco de 2 kg para perros senior." },
+            { id: 100, name: "NutraPro Vitality gatos adultos 2kg", category: "alimentos", pet: "gatos", price: 10.41, tag: "Alimento super premium gatos adultos", description: "Alimento seco Vitality de 2 kg para gatos adultos." },
+            { id: 101, name: "NutraPro Vitality gatos adultos 500g", category: "alimentos", pet: "gatos", price: 3.58, tag: "Alimento super premium gatos adultos", description: "Alimento seco Vitality de 500 g para gatos adultos." },
+            { id: 102, name: "NutriCat arena lavanda 4kg", category: "higiene", pet: "gatos", price: 7.75, tag: "Arena para Gatos", description: "Arena sanitaria de 4 kg con aroma a lavanda." },
+            { id: 103, name: "Nutritec Arena para Gatos manzana 4kg", category: "higiene", pet: "gatos", price: 7.75, tag: "Arena para Gatos", description: "Arena sanitaria de 4 kg con aroma a manzana." },
+            { id: 104, name: "Nutritec Cat alimento para gatos", category: "alimentos", pet: "gatos", price: 3.15, tag: "Alimento super premium gatos adultos", description: "Alimento seco para gatos adultos." },
+            { id: 105, name: "Pala recogedora de desechos de mascotas", category: "higiene", pet: "perros", price: 3.75, tag: "Nuevos productos", description: "Pala práctica para recoger desechos de tu mascota." },
+            { id: 106, name: "Pawise arnés gris", category: "accesorios", pet: "perros", price: 8.25, tag: "Collares y correas para perros", description: "Arnés gris marca Pawise para paseos seguros." },
+            { id: 107, name: "Pet Grooming Dryer 2 en 1", category: "accesorios", pet: "perros", price: 18.50, tag: "Secadoras y peines", description: "Secadora y cepillo 2 en 1 para secado y cepillado." },
+            { id: 108, name: "Pet Potty verde bandeja sanitaria", category: "higiene", pet: "perros", price: 23.00, tag: "Baño artificial para mascotas", description: "Bandeja sanitaria verde tipo baño artificial para mascotas." },
+            { id: 109, name: "Petque correa arnes beige", category: "accesorios", pet: "perros", price: 6.50, tag: "Collares y correas para perros", description: "Conjunto de correa y arnés en tono beige." },
+            { id: 110, name: "Petz shampoo azul clorhexidina", category: "higiene", pet: "perros", price: 10.26, tag: "Shampoo y jabones", description: "Shampoo con clorhexidina para cuidado e higiene de la piel." },
+            { id: 111, name: "Petz Shampoo Cachorros", category: "higiene", pet: "perros", price: 4.45, tag: "Shampoo y jabones", description: "Shampoo suave formulado especialmente para cachorros." },
+            { id: 112, name: "Petz shampoo fipronil", category: "higiene", pet: "perros", price: 7.10, tag: "Shampoo y jabones", description: "Shampoo con fipronil para higiene y protección." },
+            { id: 113, name: "Petz shampoo ketoconazol", category: "higiene", pet: "perros", price: 12.00, tag: "Shampoo y jabones", description: "Shampoo con ketoconazol para el cuidado del pelaje y piel." },
+            { id: 114, name: "Pro-can Adultos pollo", category: "alimentos", pet: "perros", price: 1.00, tag: "Alimento premium perros adultos", description: "Alimento sabor pollo para perros adultos." },
+            { id: 115, name: "ProCat Care gatos adultos pollo", category: "alimentos", pet: "gatos", price: 1.35, tag: "Alimento super premium gatos adultos", description: "Alimento sabor pollo para gatos adultos." },
+            { id: 116, name: "Pulga Kill antipulgas perros 2.68ml", category: "higiene", pet: "perros", price: 7.80, tag: "Antipulgas", description: "Antipulgas de 2.68 ml para perros." },
+            { id: 117, name: "Pure Nature atún comida húmeda para gatos", category: "alimentos", pet: "gatos", price: 1.04, tag: "Comida húmeda para gatos", description: "Comida húmeda sabor atún para gatos." },
+            { id: 118, name: "Pure Nature Carne y Vegetales", category: "alimentos", pet: "perros", price: 0.88, tag: "Comida húmeda para perros", description: "Comida húmeda con carne y vegetales para perros." },
+            { id: 119, name: "Pure Nature comida húmeda gato hígado de pollo", category: "alimentos", pet: "gatos", price: 1.04, tag: "Gatos", description: "Comida húmeda sabor hígado de pollo para gatos." },
+            { id: 120, name: "Pure Nature comida húmeda gatos", category: "alimentos", pet: "gatos", price: 1.04, tag: "Gatos", description: "Comida húmeda para gatos." },
+            { id: 121, name: "Pure Nature comida húmeda para gatos", category: "alimentos", pet: "gatos", price: 1.04, tag: "Comida húmeda para gatos", description: "Comida húmeda nutritiva para gatos." },
+            { id: 122, name: "Pure Nature comida húmeda perros", category: "alimentos", pet: "perros", price: 0.88, tag: "Perros", description: "Comida húmeda para perros." },
+            { id: 123, name: "Pure Nature Pavo y Vegetales", category: "alimentos", pet: "perros", price: 0.88, tag: "Comida húmeda para perros", description: "Comida húmeda con pavo y vegetales para perros." },
+            { id: 124, name: "Pure Nature Plus atún y cangrejo comida húmeda", category: "alimentos", pet: "gatos", price: 1.35, tag: "Gatos", description: "Comida húmeda Plus sabor atún y cangrejo para gatos." },
+            { id: 125, name: "Pure Nature Plus atún y salmón", category: "alimentos", pet: "gatos", price: 1.35, tag: "Gatos", description: "Comida húmeda Plus sabor atún y salmón para gatos." },
+            { id: 126, name: "Pure Nature Plus pouch gato esterilizado", category: "alimentos", pet: "gatos", price: 1.35, tag: "Comida húmeda para gatos", description: "Pouch húmedo especial para gatos esterilizados." },
+            { id: 127, name: "Pure Nature pollo y vegetales", category: "alimentos", pet: "perros", price: 0.88, tag: "Comida húmeda para perros", description: "Comida húmeda con pollo y vegetales para perros." },
+            { id: 128, name: "Purina Cat Chow azul alimento gatos adultos", category: "alimentos", pet: "gatos", price: 12.36, tag: "Alimento super premium gatos adultos", description: "Alimento seco Cat Chow línea azul para gatos adultos." },
+            { id: 129, name: "Purina Cat Chow azul alimento para gatos", category: "alimentos", pet: "gatos", price: 13.43, tag: "Gatos", description: "Alimento seco para gatos línea azul." },
+            { id: 130, name: "Purina Cat Chow pescado adultos", category: "alimentos", pet: "gatos", price: 11.83, tag: "Alimento super premium gatos adultos", description: "Alimento seco sabor pescado para gatos adultos." },
+            { id: 131, name: "Purina Dog Chow Adultos grandes verde", category: "alimentos", pet: "perros", price: 10.36, tag: "Alimento premium perros adultos", description: "Alimento seco para perros adultos de razas grandes." },
+            { id: 132, name: "Purina Dog Chow adultos minis y pequeños", category: "alimentos", pet: "perros", price: 10.36, tag: "Alimento premium perros adultos", description: "Alimento seco para perros adultos minis y pequeños." },
+            { id: 133, name: "Purina Dog Chow cachorro", category: "alimentos", pet: "perros", price: 1.13, tag: "Alimento premium perros cachorros", description: "Alimento húmedo/sobre para cachorros." },
+            { id: 134, name: "Purina Dog Chow cachorro 85g", category: "alimentos", pet: "perros", price: 1.13, tag: "Perros", description: "Sobre de 85 g para cachorros." },
+            { id: 135, name: "Purina Dog Chow Gran Comienzo cachorros 2kg", category: "alimentos", pet: "perros", price: 10.75, tag: "Alimento premium perros cachorros", description: "Alimento seco Gran Comienzo de 2 kg para cachorros." },
+            { id: 136, name: "Purina Dog Chow pollo adulto", category: "alimentos", pet: "perros", price: 1.13, tag: "Alimento premium perros adultos", description: "Sobre sabor pollo para perro adulto." },
+            { id: 137, name: "Purina Dog Chow verde comida húmeda adulto", category: "alimentos", pet: "perros", price: 1.13, tag: "Perros", description: "Comida húmeda verde para perro adulto." },
+            { id: 138, name: "Purina Felix atún", category: "alimentos", pet: "gatos", price: 1.49, tag: "Gatos", description: "Comida húmeda sabor atún para gatos." },
+            { id: 139, name: "Purina Felix gattitos carne", category: "alimentos", pet: "gatos", price: 1.49, tag: "Gatos", description: "Comida húmeda sabor carne para gatitos." },
+            { id: 140, name: "Rascador Gris con túnel", category: "accesorios", pet: "gatos", price: 28.25, tag: "Gatos", description: "Rascador gris con túnel de diversión para gatos." },
+            { id: 141, name: "Rascador para gato beige", category: "accesorios", pet: "gatos", price: 22.00, tag: "Juegos para gatos", description: "Rascador en tono beige para el cuidado de uñas y juego." },
+            { id: 142, name: "Sano Can jabón cosmético 80g", category: "higiene", pet: "perros", price: 3.60, tag: "Shampoo y jabones", description: "Jabón cosmético de 80 g para el baño de perros." },
+            { id: 143, name: "SMART Selection paté pollo perros", category: "alimentos", pet: "perros", price: 5.76, tag: "Perros", description: "Paté sabor pollo para perros." },
+            { id: 144, name: "Smart Selection salchichas para perros", category: "alimentos", pet: "perros", price: 8.17, tag: "Snacks para perros", description: "Salchichas snack para perros." },
+            { id: 145, name: "Transportador gris expandible para gatos", category: "accesorios", pet: "gatos", price: 23.50, tag: "Transportadores", description: "Transportador gris expandible con ventilación para gatos." },
+            { id: 146, name: "Transportador plastico blanco con naranja para mascotas", category: "accesorios", pet: "perros", price: 27.50, tag: "Transportadores", description: "Transportador rígido blanco y naranja para mascotas." },
+            { id: 147, name: "Transportador rosa y negro", category: "accesorios", pet: "perros", price: 22.75, tag: "Transportadores", description: "Transportador en colores rosa y negro para mascotas." },
+            { id: 148, name: "Wanu Natures Patitas de Pollo", category: "alimentos", pet: "perros", price: 3.05, tag: "Snacks para perros", description: "Snack de patitas de pollo para perros." },
+            { id: 149, name: "Wau W Natures Aritos", category: "alimentos", pet: "perros", price: 1.22, tag: "Snacks para perros", description: "Aritos snack para perros." },
+            { id: 150, name: "Whiskas Adulto Atún en Salsa", category: "alimentos", pet: "gatos", price: 2.89, tag: "Gatos", description: "Sobre sabor atún en salsa para gatos adultos." },
+            { id: 151, name: "Whiskas salmón en salsa 85g", category: "alimentos", pet: "gatos", price: 2.89, tag: "Gatos", description: "Sobre de 85 g sabor salmón en salsa para gatos." },
+            { id: 152, name: "WhuW Natures snacks verdes para perros", category: "alimentos", pet: "perros", price: 2.04, tag: "Snacks para perros", description: "Snacks verdes para perros." },
+            { id: 153, name: "WUW Brownie Dog snacks", category: "alimentos", pet: "perros", price: 0.99, tag: "Snacks para perros", description: "Snacks tipo brownie para perros." },
+            { id: 154, name: "XS correa retráctil verde para perros", category: "accesorios", pet: "perros", price: 7.00, tag: "Collares y correas para perros", description: "Correa retráctil verde talla XS para perros." },
+            { id: 155, name: "YOKOAI arnes gris para perro", category: "accesorios", pet: "perros", price: 6.50, tag: "Collares y correas para perros", description: "Arnés gris para perro." }
+        ].map(item => ({
+            ...item,
+            image: getProductImage(item)
+        }));
+
+        function getProductImage(item) {
+            const n = item.name.toLowerCase();
+            if (n.includes("cama blanca")) return IMG_BED_WHITE;
+            if (n.includes("cama peluda")) return IMG_BED_GREEN;
+            if (n.includes("arnes") || n.includes("arnés") || n.includes("correa")) return IMG_HARNESS;
+            if (n.includes("arena")) return IMG_CAT_LITTER;
+            if (n.includes("jabón") || n.includes("shampoo") || n.includes("pulga") || n.includes("tapetes") || n.includes("pala") || n.includes("potty")) return IMG_HYGIENE;
+            if (n.includes("juguete") || n.includes("rascador")) return IMG_TOYS;
+            if (n.includes("snack") || n.includes("masticable") || n.includes("huesitos") || n.includes("salchichas") || n.includes("aritos") || n.includes("patitas") || n.includes("brownie")) return IMG_SNACKS;
+            if (n.includes("húmedo") || n.includes("paté") || n.includes("salsa") || n.includes("trocitos") || n.includes("pouch") || n.includes("atún") || n.includes("salmón") || n.includes("cordero") || n.includes("higado") || n.includes("carne y vegetales") || n.includes("pavo y vegetales") || n.includes("pollo y vegetales")) return IMG_WET_FOOD;
+            if (item.pet === "gatos") return IMG_CAT_FOOD;
+            if (n.includes("cachorro") || n.includes("cachorros")) return IMG_PUPPY_FOOD;
+            return IMG_DOG_FOOD;
+        }
 
         let cart = [];
         let currentCategory = 'todos';
 
-        // Renderizar productos en pantalla
         function renderProducts() {
             const grid = document.getElementById('products-grid');
             const noResults = document.getElementById('no-results');
@@ -582,7 +547,7 @@
 
             const filtered = products.filter(p => {
                 const matchesCat = currentCategory === 'todos' || p.category === currentCategory || p.pet === currentCategory;
-                const matchesSearch = p.name.toLowerCase().includes(searchText) || p.description.toLowerCase().includes(searchText);
+                const matchesSearch = p.name.toLowerCase().includes(searchText) || p.description.toLowerCase().includes(searchText) || p.tag.toLowerCase().includes(searchText);
                 return matchesCat && matchesSearch;
             });
 
@@ -601,10 +566,7 @@
                             ${product.tag ? `<span class="absolute top-3 left-3 bg-lucmaOrange text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">${product.tag}</span>` : ''}
                         </div>
                         <div class="p-5">
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="text-xs font-bold uppercase tracking-wider text-lucmaTeal">${product.pet}</span>
-                                <span class="text-xs font-bold text-gray-400">${product.stock} disponibles</span>
-                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-lucmaTeal">${product.pet}</span>
                             <h3 class="text-lg font-bold text-gray-800 mt-1">${product.name}</h3>
                             <p class="text-sm text-gray-500 mt-1 line-clamp-2">${product.description}</p>
                         </div>
@@ -622,7 +584,6 @@
             lucide.createIcons();
         }
 
-        // Cambiar filtro de categoría
         function setCategory(cat) {
             currentCategory = cat;
             document.querySelectorAll('.cat-btn').forEach(btn => {
@@ -646,7 +607,6 @@
             renderProducts();
         }
 
-        // Funciones del Carrito
         function addToCart(id) {
             const product = products.find(p => p.id === id);
             const existing = cart.find(item => item.id === id);
@@ -712,7 +672,6 @@
             setTimeout(() => toast.classList.add('opacity-0'), 2000);
         }
 
-        // Enviar pedido estructurado a WhatsApp
         function checkoutWhatsApp() {
             if (cart.length === 0) {
                 alert("Agrega al menos un producto a tu carrito antes de pedir.");
@@ -732,7 +691,6 @@
             window.open(url, '_blank');
         }
 
-        // Inicializar tienda
         renderProducts();
         lucide.createIcons();
     </script>
