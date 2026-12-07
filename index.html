@@ -123,7 +123,7 @@
             <!-- Buscador y Carrito -->
             <div class="flex items-center gap-2 sm:gap-3 shrink-0">
                 <div class="relative hidden sm:block">
-                    <input type="text" id="searchInput" onkeyup="filterProducts()" placeholder="Buscar alimento, juguete..." 
+                    <input type="text" id="searchInput" onkeyup="filterProducts()" placeholder="Buscar alimento, cama, arnés..." 
                            class="pl-9 pr-4 py-2 rounded-full border-2 border-lucmaSky focus:border-lucmaTeal focus:outline-none text-sm w-44 xl:w-64 transition">
                     <i data-lucide="search" class="w-4 h-4 text-gray-400 absolute left-3 top-3"></i>
                 </div>
@@ -142,17 +142,17 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center">
             <div class="space-y-6 text-center md:text-left">
                 <span class="inline-block bg-white text-lucmaTeal font-extrabold px-4 py-1.5 rounded-full text-sm shadow-sm">
-                    🐶 Perros • 🐱 Gatos • 🧶 Accesorios
+                    🐶 Perros • 🐱 Gatos • 🧶 Accesorios • 🧼 Higiene
                 </span>
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-lucmaTeal leading-tight">
                     Todo para consentir a <span class="text-lucmaOrange">tus mascotas</span>
                 </h1>
                 <p class="text-lg text-gray-600 font-semibold max-w-lg mx-auto md:mx-0">
-                    Encuentra alimentos nutritivos, camas ultra cómodas, juguetes divertidos y accesorios únicos en LUCMA Pets Boutique.
+                    Descubre nuestro stock actualizado de alimentos secos y húmedos, camas suaves, arneses, jabones y accesorios en LUCMA Pets Boutique.
                 </p>
                 <div class="flex flex-wrap gap-4 justify-center md:justify-start pt-2">
                     <a href="#catalogo" class="bg-lucmaOrange hover:bg-lucmaOrangeHover text-white font-bold px-8 py-4 rounded-full shadow-lg transition transform hover:-translate-y-0.5 flex items-center gap-2">
-                        Ver Productos <i data-lucide="arrow-down-circle" class="w-5 h-5"></i>
+                        Ver Catálogo <i data-lucide="arrow-down-circle" class="w-5 h-5"></i>
                     </a>
                     <a href="https://wa.me/593968503048?text=Hola%20LUCMA%20Pets%20Boutique,%20quisiera%20hacer%20una%20consulta" target="_blank" 
                        class="bg-white hover:bg-gray-50 text-lucmaTeal border-2 border-lucmaTeal font-bold px-6 py-4 rounded-full transition flex items-center gap-2">
@@ -171,7 +171,7 @@
                          alt="LUCMA Pets Boutique Logo" 
                          class="w-64 sm:w-72 h-auto mx-auto object-contain mb-4 drop-shadow-sm">
                     <p class="brand-font text-xl text-lucmaTeal font-bold">Calidad y cariño en cada detalle 🧡</p>
-                    <p class="text-sm text-gray-500 mt-1">Entregas rápidas y atención personalizada</p>
+                    <p class="text-sm text-gray-500 mt-1">Stock disponible con pedido rápido por WhatsApp</p>
                 </div>
             </div>
         </div>
@@ -181,7 +181,7 @@
     <main id="catalogo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 flex-grow">
         <div class="text-center mb-10">
             <h2 class="text-3xl sm:text-4xl font-bold text-lucmaTeal">Nuestro Catálogo</h2>
-            <p class="text-gray-500 font-semibold mt-2">Selecciona una categoría o agrega tus productos favoritos al carrito</p>
+            <p class="text-gray-500 font-semibold mt-2">20 productos disponibles en stock • Filtra por categoría o agrega directo al carrito</p>
         </div>
 
         <!-- Buscador Móvil -->
@@ -193,7 +193,7 @@
         <!-- Filtros de Categoría -->
         <div class="flex flex-wrap justify-center gap-3 mb-10" id="category-filters">
             <button onclick="setCategory('todos')" data-cat="todos" class="cat-btn active bg-lucmaTeal text-white font-bold px-6 py-2.5 rounded-full shadow-sm transition">
-                Todos
+                Todos (20)
             </button>
             <button onclick="setCategory('perros')" data-cat="perros" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-6 py-2.5 rounded-full border border-gray-200 transition">
                 🐶 Perros
@@ -202,10 +202,10 @@
                 🐱 Gatos
             </button>
             <button onclick="setCategory('alimentos')" data-cat="alimentos" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-6 py-2.5 rounded-full border border-gray-200 transition">
-                🦴 Alimentos y Snacks
+                🦴 Alimentos y Húmedos
             </button>
             <button onclick="setCategory('accesorios')" data-cat="accesorios" class="cat-btn bg-white text-gray-700 hover:bg-lucmaSky font-bold px-6 py-2.5 rounded-full border border-gray-200 transition">
-                🎀 Accesorios y Camas
+                🛏️ Camas, Arneses e Higiene
             </button>
         </div>
 
@@ -255,7 +255,7 @@
                     <img src="https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_00000000d6a881f5ab366df8583cb3e2.png" alt="LUCMA Pets Boutique" class="h-14 w-auto object-contain">
                 </div>
                 <p class="text-teal-100 text-sm leading-relaxed">
-                    Todo para tus mascotas. Encuentra amor, estilo y bienestar para perros y gatos en un solo lugar.
+                    Todo para tus mascotas ❤️ Encuentra amor, estilo y bienestar para perros y gatos en un solo lugar.
                 </p>
             </div>
             <div>
@@ -345,89 +345,229 @@
     <!-- Lógica de la Tienda (Productos y Carrito) -->
     <script>
         // 1. CONFIGURACIÓN DE TU TIENDA
-        const WHATSAPP_NUMBER = "593968503048"; 
+        const WHATSAPP_NUMBER = "593968503048";
 
-        // 2. CATÁLOGO DE PRODUCTOS (Puedes agregar, quitar o editar precios e imágenes aquí)
+        // 2. CATÁLOGO DE PRODUCTOS EN STOCK (LUCMA Pets Boutique)
         const products = [
             {
                 id: 1,
-                name: "Cama Nube Ultra Suave",
-                category: "accesorios",
-                pet: "perros",
-                price: 28.50,
-                tag: "Más Vendido",
-                image: "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_00000000e76081f5aa87fff10544d546.png",
-                description: "Cama antiestrés lavable, ideal para un descanso profundo."
+                name: "Avant Premium gatos esterilizado 1.7 kg",
+                category: "alimentos",
+                pet: "gatos",
+                price: 10.95,
+                stock: 2,
+                tag: "2 disp.",
+                image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa blanca y rosa de plástico, mediana, rectangular. Alimento para gatos esterilizados de 1.7 kg."
             },
             {
                 id: 2,
-                name: "Rascador Torre para Gatos",
-                category: "accesorios",
-                pet: "gatos",
-                price: 34.00,
-                tag: "Nuevo",
-                image: "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_0000000070d481f5bc2046134d8fee10.png",
-                description: "Poste de sisal natural con pompón interactivo."
+                name: "Alcon naranja adultos",
+                category: "alimentos",
+                pet: "perros",
+                price: 3.38,
+                stock: 3,
+                tag: "3 disp.",
+                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
+                description: "Fundas naranja y verde de 2 kg, alimento seco para perros adultos."
             },
             {
                 id: 3,
-                name: "Alimento Premium Adultos 4kg",
+                name: "Avant Premium Adultos Pollo",
                 category: "alimentos",
                 pet: "perros",
-                price: 22.00,
-                tag: "Nutrición",
+                price: 20.53,
+                stock: 3,
+                tag: "3 disp.",
                 image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
-                description: "Con proteína de salmón, omega 3 y 6 para pelaje brillante."
+                description: "Bolsa negra y naranja de alimento seco para perros adultos."
             },
             {
                 id: 4,
-                name: "Arnés Ergonómico Reflectivo",
-                category: "accesorios",
+                name: "AVANT Premium Adultos Razas Miniaturas y Pequeñas 4kg",
+                category: "alimentos",
                 pet: "perros",
-                price: 16.50,
-                tag: "",
-                image: "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_000000001c5081f58de81acf765b3eda.png",
-                description: "Ajustable, acolchado y seguro para paseos nocturnos."
+                price: 21.47,
+                stock: 3,
+                tag: "4 kg",
+                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa negra y naranja, 4 kilos, croquetas para perro adulto de razas miniaturas y pequeñas."
             },
             {
                 id: 5,
-                name: "Snacks Naturales de Pollo",
+                name: "Avant Premium Senior 4kg",
                 category: "alimentos",
                 pet: "perros",
-                price: 6.50,
-                tag: "100% Natural",
-                image: "https://images.unsplash.com/photo-1582798358481-d199fb7347bb?auto=format&fit=crop&w=500&q=80",
-                description: "Premios deshidratados sin conservantes artificiales."
+                price: 21.57,
+                stock: 3,
+                tag: "Senior 4kg",
+                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa negra grande con detalles morados, alimento seco para perro senior."
             },
             {
                 id: 6,
-                name: "Fuente Bebedero Automática",
-                category: "accesorios",
-                pet: "gatos",
-                price: 24.99,
-                tag: "Top Gatos",
-                image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80",
-                description: "Agua fresca y filtrada en movimiento todo el día."
+                name: "Avant Premium Sensitive perro 4kg",
+                category: "alimentos",
+                pet: "perros",
+                price: 33.10,
+                stock: 3,
+                tag: "Sensitive",
+                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa negra con detalles naranjas, alimento seco para perro, 4 kg."
             },
             {
                 id: 7,
-                name: "Pack Juguetes Mordedores",
-                category: "perros",
+                name: "Bio Cani rojo alimento perros adultos 2kg",
+                category: "alimentos",
                 pet: "perros",
-                price: 12.00,
-                tag: "Oferta",
-                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
-                description: "Set de 3 cuerdas resistentes para limpieza dental y juego."
+                price: 8.75,
+                stock: 2,
+                tag: "2 disp.",
+                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa roja de alimento seco 2 kg para perros adultos."
             },
             {
                 id: 8,
-                name: "Alimento Húmedo Gourmet Gatos",
+                name: "Cani Adultos alimento para perros 31kg",
+                category: "alimentos",
+                pet: "perros",
+                price: 0.75,
+                stock: 68,
+                tag: "68 disp.",
+                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa azul grande de plástico con perro, 31 kg."
+            },
+            {
+                id: 9,
+                name: "Cani alimento premium adultos 4kg",
+                category: "alimentos",
+                pet: "perros",
+                price: 16.95,
+                stock: 2,
+                tag: "4 kg",
+                image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa plástica roja y negra de 4 kg para perros adultos."
+            },
+            {
+                id: 10,
+                name: "Avant cachorro mini pollo 4kg",
+                category: "alimentos",
+                pet: "perros",
+                price: 22.50,
+                stock: 3,
+                tag: "Cachorro",
+                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa negra plástica 4 kilos con detalles turquesa y perro cachorro mini sabor pollo."
+            },
+            {
+                id: 11,
+                name: "Avant Cachorros Pollo 4kg",
+                category: "alimentos",
+                pet: "perros",
+                price: 21.66,
+                stock: 3,
+                tag: "Cachorros",
+                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa negra mediana con detalles azul y blanco, croqueta redonda."
+            },
+            {
+                id: 12,
+                name: "Avant Premium Cachorros Pollo 4kg",
+                category: "alimentos",
+                pet: "perros",
+                price: 21.66,
+                stock: 3,
+                tag: "4 kg",
+                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa negra y azul, croquetas secas, 4 kilos."
+            },
+            {
+                id: 13,
+                name: "Avant Premium gatos 1,7 kg",
                 category: "alimentos",
                 pet: "gatos",
-                price: 3.25,
-                tag: "",
+                price: 10.95,
+                stock: 3,
+                tag: "Gatos 1.7kg",
+                image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80",
+                description: "Saco blanco y morado de alimento seco para gatos."
+            },
+            {
+                id: 14,
+                name: "Asuntol jabón para perros",
+                category: "accesorios",
+                pet: "perros",
+                price: 5.55,
+                stock: 13,
+                tag: "13 disp.",
+                image: "https://images.unsplash.com/photo-1582798358481-d199fb7347bb?auto=format&fit=crop&w=500&q=80",
+                description: "Jabón rojo y amarillo en caja de cartón 100 g."
+            },
+            {
+                id: 15,
+                name: "Cama blanca y café redonda para mascotas",
+                category: "accesorios",
+                pet: "perros",
+                price: 25.00,
+                stock: 2,
+                tag: "Cama Nido",
+                image: "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_00000000e76081f5aa87fff10544d546.png",
+                description: "Cama blanca acolchada, redonda, suave, tipo nido."
+            },
+            {
+                id: 16,
+                name: "Cama peluda verde y cafe",
+                category: "accesorios",
+                pet: "gatos",
+                price: 13.50,
+                stock: 2,
+                tag: "2 disp.",
+                image: "https://images.unsplash.com/photo-1545249390-6bdfa286032f?auto=format&fit=crop&w=500&q=80",
+                description: "Cama redonda verde de felpa suave con interior beige."
+            },
+            {
+                id: 17,
+                name: "Arnes gris para perro con correa",
+                category: "accesorios",
+                pet: "perros",
+                price: 7.25,
+                stock: 1,
+                tag: "Último (1)",
+                image: "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/file_000000001c5081f58de81acf765b3eda.png",
+                description: "Arnés gris de nylon con correa y manija acolchada."
+            },
+            {
+                id: 18,
+                name: "BDL cortadora de pelo eléctrica",
+                category: "accesorios",
+                pet: "perros",
+                price: 18.75,
+                stock: 1,
+                tag: "Último (1)",
+                image: "https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?auto=format&fit=crop&w=500&q=80",
+                description: "Cortadora eléctrica beige y negra, tamaño mediano, forma alargada."
+            },
+            {
+                id: 19,
+                name: "Alcon azul alimento para cachorros 2kg",
+                category: "alimentos",
+                pet: "perros",
+                price: 4.13,
+                stock: 3,
+                tag: "Cachorros 2kg",
+                image: "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80",
+                description: "Bolsa azul de plástico con alimento seco sabor pollo 2 kg."
+            },
+            {
+                id: 20,
+                name: "Alimento húmedo cordero y vegetales",
+                category: "alimentos",
+                pet: "gatos",
+                price: 0.88,
+                stock: 3,
+                tag: "Húmedo",
                 image: "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=500&q=80",
-                description: "Trozos de atún en salsa nutritiva enriquecida con taurina."
+                description: "Lata metálica pequeña color azul con tapa abre fácil."
             }
         ];
 
@@ -461,7 +601,10 @@
                             ${product.tag ? `<span class="absolute top-3 left-3 bg-lucmaOrange text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">${product.tag}</span>` : ''}
                         </div>
                         <div class="p-5">
-                            <span class="text-xs font-bold uppercase tracking-wider text-lucmaTeal">${product.pet}</span>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-lucmaTeal">${product.pet}</span>
+                                <span class="text-xs font-bold text-gray-400">${product.stock} disponibles</span>
+                            </div>
                             <h3 class="text-lg font-bold text-gray-800 mt-1">${product.name}</h3>
                             <p class="text-sm text-gray-500 mt-1 line-clamp-2">${product.description}</p>
                         </div>
