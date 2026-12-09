@@ -372,6 +372,7 @@
         const IMG_CANI_ADULTOS_PEQUENAS_4KG = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_174655_edit_232759917011312.jpg";
         const IMG_CANI_PREMIUM_CACHORROS_2KG = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_175943_edit_233539082272942.jpg";
         const IMG_CANI_PREMIUM_CACHORROS_4KG = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_180702_edit_233984849998553.jpg";
+        const IMG_CANI_PREMIUM_ADULTOS_2KG_TAZAS_PEQUENAS = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_175459_edit_233238303335609.jpg";
         const IMG_DOG_FOOD = "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80";
         const IMG_PUPPY_FOOD = "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80";
         const IMG_CAT_FOOD = "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80";
@@ -412,7 +413,7 @@
             { id: 25, name: "Cani Premium Adultos Razas Pequeñas 4kg", category: "alimentos", pet: "perros", price: 19.25, tag: "Alimento premium perros adultos", description: "Alimento seco de 4 kg para perros adultos de razas pequeñas." },
             { id: 26, name: "Cani Premium Cachorros 2kg", category: "alimentos", pet: "perros", price: 10.70, tag: "Alimento premium perros cachorros", description: "Alimento para cachorros en presentación de 2 kg." },
             { id: 27, name: "Cani Premium cachorros 4kg", category: "alimentos", pet: "perros", price: 20.10, tag: "Alimento premium perros cachorros", description: "Alimento para cachorros en presentación de 4 kg." },
-            { id: 28, name: "Cani rojo alimento perro adultos", category: "alimentos", pet: "perros", price: 10.00, tag: "Alimento premium perros adultos", description: "Alimento seco formulado para perros adultos." },
+            { id: 28, name: "Cani premium adultos 2kg tazas pequeñas", category: "alimentos", pet: "perros", price: 10.00, tag: "Alimento premium perros adultos", description: "Alimento seco de 2 kg para perros adultos de tazas pequeñas." },
             { id: 29, name: "Carnitas Cerdo Salmón trocitos", category: "alimentos", pet: "perros", price: 1.20, tag: "Perros", description: "Trocitos de cerdo y salmón para perros." },
             { id: 30, name: "Carnitas Cream snack gatos atún", category: "alimentos", pet: "gatos", price: 4.74, tag: "Snacks para gatos", description: "Snack cremoso sabor atún para gatos." },
             { id: 31, name: "Carnitas Cream snack premium cerdo", category: "alimentos", pet: "gatos", price: 4.74, tag: "Snacks para gatos", description: "Snack cremoso sabor cerdo para gatos." },
@@ -570,6 +571,7 @@
             if (n.includes("adultos razas pequeñas") && n.includes("4kg")) return IMG_CANI_ADULTOS_PEQUENAS_4KG;
             if (n.includes("cani premium cachorros") && n.includes("2kg")) return IMG_CANI_PREMIUM_CACHORROS_2KG;
             if (n.includes("cani premium cachorros") && n.includes("4kg")) return IMG_CANI_PREMIUM_CACHORROS_4KG;
+            if (n.includes("cani premium adultos") && n.includes("2kg") && n.includes("tazas pequeñas")) return IMG_CANI_PREMIUM_ADULTOS_2KG_TAZAS_PEQUENAS;
             if (n.includes("cama blanca")) return IMG_BED_WHITE;
             if (n.includes("cama peluda")) return IMG_BED_GREEN;
             if (n.includes("arnes") || n.includes("arnés") || n.includes("correa")) return IMG_HARNESS;
