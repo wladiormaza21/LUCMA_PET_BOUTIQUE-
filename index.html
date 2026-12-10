@@ -379,6 +379,7 @@
         const IMG_CARNITAS_PAVO_SALMON_TROCITOS = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_191043_edit_237529574959284.jpg";
         const IMG_CARNITAS_PAVO_TERNERA_SALSA = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_192644_edit_238341487571839.jpg";
         const IMG_CARNITAS_POLLO_CERDO_HUMEDA_GATO = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_193511_edit_238839400214045.jpg";
+        const IMG_CARNITAS_SNACK_CARNE_GATO_100G = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_194313_edit_239321098208549.jpg";
         const IMG_DOG_FOOD = "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80";
         const IMG_PUPPY_FOOD = "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80";
         const IMG_CAT_FOOD = "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80";
@@ -426,7 +427,7 @@
             { id: 32, name: "Carnitas Pavo Salmón trocitos", category: "alimentos", pet: "gatos", price: 1.25, tag: "Gatos", description: "Trocitos de pavo y salmón para gatos." },
             { id: 33, name: "Carnitas Pavo y Ternera Trocitos en Salsa", category: "alimentos", pet: "perros", price: 1.20, tag: "Perros", description: "Trocitos de pavo y ternera en salsa para perros." },
             { id: 34, name: "Carnitas Pollo Cerdo comida húmeda gatos adultos", category: "alimentos", pet: "gatos", price: 1.25, tag: "Gatos", description: "Comida húmeda pollo y cerdo para gatos adultos." },
-            { id: 35, name: "Carnitas snack de carne para gatos", category: "alimentos", pet: "gatos", price: 3.63, tag: "Snacks para gatos", description: "Snack sabor carne ideal para consentir a tu gato." },
+            { id: 35, name: "Carnitas snack de carne para gatos 100g", category: "alimentos", pet: "gatos", price: 3.63, tag: "Snacks para gatos", description: "Snack de 100 g sabor carne ideal para consentir a tu gato." },
             { id: 36, name: "Carnitas Snack Premium de carne", category: "alimentos", pet: "perros", price: 4.06, tag: "Snacks para perros", description: "Snack sabor carne para perros." },
             { id: 37, name: "Carnitas Snack Premium XL", category: "alimentos", pet: "perros", price: 7.92, tag: "Snacks para perros", description: "Snack tamaño XL para perros." },
             { id: 38, name: "Carnitas trocitos en salsa", category: "alimentos", pet: "perros", price: 1.20, tag: "Perros", description: "Trocitos en salsa para perros." },
@@ -584,6 +585,7 @@
             if (n.includes("carnitas pavo salmón") || n.includes("carnitas pavo salmon")) return IMG_CARNITAS_PAVO_SALMON_TROCITOS;
             if (n.includes("carnitas pavo y ternera")) return IMG_CARNITAS_PAVO_TERNERA_SALSA;
             if (n.includes("carnitas pollo cerdo") && n.includes("gatos adultos")) return IMG_CARNITAS_POLLO_CERDO_HUMEDA_GATO;
+            if (n.includes("carnitas snack de carne para gatos")) return IMG_CARNITAS_SNACK_CARNE_GATO_100G;
             if (n.includes("cama blanca")) return IMG_BED_WHITE;
             if (n.includes("cama peluda")) return IMG_BED_GREEN;
             if (n.includes("arnes") || n.includes("arnés") || n.includes("correa")) return IMG_HARNESS;
