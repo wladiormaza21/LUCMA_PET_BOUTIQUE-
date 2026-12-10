@@ -454,6 +454,7 @@
         const IMG_COMEDERO_DOBLE_ACERO_AZUL = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_205747_edit_243825413418289.jpg";
         const IMG_COMEDERO_LENTO_REDONDO = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_211447.jpg";
         const IMG_DISPENSADOR_BLANCO_AUTOMATICO = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_212046.jpg";
+        const IMG_DISPENSADOR_TURQUESA = "https://raw.githubusercontent.com/wladiormaza21/LUCMA_PET_BOUTIQUE-/refs/heads/main/IMG_20261209_213843.jpg";
         const IMG_DOG_FOOD = "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=500&q=80";
         const IMG_PUPPY_FOOD = "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=500&q=80";
         const IMG_CAT_FOOD = "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=500&q=80";
@@ -478,6 +479,9 @@
             }
             if (n.includes("dispensador blanco automatico") || n.includes("dispensador blanco automático")) {
                 return "Dispensador automático en acabado blanco para mantener el alimento o agua siempre accesible y ordenado, ideal para rutinas diarias de alimentación en casa.";
+            }
+            if (n.includes("dispensador turquesa")) {
+                return "Dispensador en tono turquesa práctico y funcional para facilitar la alimentación o hidratación diaria de tu mascota, manteniendo el área limpia y organizada en casa.";
             }
             if (n.includes("comedero acero inoxidable")) {
                 return "Comedero de acero inoxidable higiénico, resistente a mordidas y de limpieza sencilla; no retiene olores y acompaña el uso diario de tu mascota.";
@@ -731,6 +735,7 @@
             if (n.includes("comedero doble acero azul")) return IMG_COMEDERO_DOBLE_ACERO_AZUL;
             if (n.includes("comedero lento redondo")) return IMG_COMEDERO_LENTO_REDONDO;
             if (n.includes("dispensador blanco automatico") || n.includes("dispensador blanco automático")) return IMG_DISPENSADOR_BLANCO_AUTOMATICO;
+            if (n.includes("dispensador turquesa")) return IMG_DISPENSADOR_TURQUESA;
             if (n.includes("cama blanca")) return IMG_BED_WHITE;
             if (n.includes("cama peluda")) return IMG_BED_GREEN;
             if (n.includes("arnes") || n.includes("arnés") || n.includes("correa")) return IMG_HARNESS;
